@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How was your visit?</title>
+<meta name="description" content="Tap what you want to mention, write a sentence or two and post it on Google.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="How was your visit?">
+<meta property="og:description" content="Tap what you want to mention, write a sentence or two and post it on Google.">
+<meta property="og:image" content="https://fewwords-app.github.io/assets/img/share.png">
+<meta property="og:url" content="https://fewwords-app.github.io/review.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})()</script>
+<script src="assets/vendor/qrcode.js" defer></script>
+<script src="assets/data.js" defer></script>
+<script src="assets/core.js" defer></script>
+<script src="assets/review.js" defer></script>
+</head>
+<body class="guest">
+<p class="demo-strip" id="strip"></p>
+<main id="main">
+<div class="topline"><span id="biz"></span><div class="lang" id="lang" role="group" aria-label="Language"><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="hi" lang="hi">हिन्दी</button></div></div>
+<h1 id="title"></h1>
+<div id="tool" class="answers" style="gap:26px">
+<div class="answers"><p id="ask" class="lead"></p><div class="chips" id="topics"></div></div>
+<div class="answers" id="answers" hidden></div>
+<button class="btn" id="make" type="button" hidden></button>
+<div class="answers" id="result" hidden>
+<label class="field"><span id="editlabel"></span><textarea id="text" maxlength="1500"></textarea></label>
+<button class="linkbtn" id="again" type="button"></button>
+<label class="check"><input type="checkbox" id="mine"><span id="minelabel"></span></label>
+<p class="err" id="err" role="alert" hidden></p>
+<button class="btn" id="copy" type="button"></button></div>
+</div>
+<div class="skipline"><span id="skiptext"></span><button class="linkbtn" id="skip" type="button"></button><span class="muted" id="private"></span></div>
+</main>
+<dialog id="done" aria-labelledby="donehead"><div><h2 id="donehead" style="font-size:1.8rem"></h2><ol id="donesteps"></ol><p class="note calm" id="demonote"></p><a class="btn" id="open" target="_blank" rel="noopener noreferrer"></a><button class="btn plain" id="close" type="button"></button></div></dialog>
+</body>
+</html>

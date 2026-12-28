@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Partners, Few Words</title>
+<meta name="description" content="Refer a business and earn 20% of its subscription, plus 5% from businesses referred by partners you introduce.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Partners, Few Words">
+<meta property="og:description" content="Refer a business and earn 20% of its subscription, plus 5% from businesses referred by partners you introduce.">
+<meta property="og:image" content="https://fewwords-app.github.io/assets/img/share.png">
+<meta property="og:url" content="https://fewwords-app.github.io/partners.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})()</script>
+<script src="assets/vendor/qrcode.js" defer></script>
+<script src="assets/data.js" defer></script>
+<script src="assets/core.js" defer></script>
+<script src="assets/partners.js" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="var(--brand)" d="M8 2h16a6 6 0 0 1 6 6v11a6 6 0 0 1-6 6H15l-7 6v-6a6 6 0 0 1-6-6V8a6 6 0 0 1 6-6z"/><path stroke="#fff" stroke-width="3" stroke-linecap="round" d="M9 10.500h14M9 17h8"/></svg>Few Words</a>
+<nav id="nav" aria-label="Main"><a href="index.html#how">How it works</a><a href="index.html#styles">Review styles</a><a href="index.html#plans">Plans</a><a href="partners.html">Partners</a><a href="about.html">About this demo</a><a class="small-only" href="dashboard.html">Open dashboard</a></nav>
+<button class="round" type="button" data-theme-switch aria-label="Use dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+<a class="btn small" href="dashboard.html">Open dashboard</a>
+<button class="round burger" type="button" data-menu aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></svg></button>
+</div></header>
+<main id="main"><div class="wrap">
+<section class="band split" style="padding-block:clamp(40px,6vw,84px)"><div class="stack"><h1>Earn when a business you refer pays</h1><p class="lead">You get 20% of its subscription every month it stays. You also get 5% from businesses referred by partners you introduced.</p><a class="btn" href="#sums">Work out an example</a></div><svg class="levels reveal" viewBox="0 0 640 400" role="img" aria-label="You earn 20 percent from a business you refer and 5 percent from a business referred by a partner you introduced"><path d="M150 82H330"/><path d="M110 122V278"/><path d="M190 318H330"/><path d="M150 122C190 220 360 150 440 278" stroke-dasharray="7 8"/><rect x="30" y="42" width="160" height="80" rx="18" fill="var(--brand)"/><text class="t w" x="110" y="89" text-anchor="middle">You</text><rect x="30" y="278" width="160" height="80" rx="18" fill="var(--tint)"/><text class="t" x="110" y="314" text-anchor="middle">Partner</text><text x="110" y="338" text-anchor="middle">you introduced</text><rect x="330" y="42" width="280" height="80" rx="18" fill="var(--surface)" stroke="var(--line)"/><text class="t" x="352" y="78">Business you referred</text><text x="352" y="103">You earn 20% of what it pays</text><rect x="330" y="278" width="280" height="96" rx="18" fill="var(--surface)" stroke="var(--line)"/><text class="t" x="352" y="312">Business they referred</text><text x="352" y="336">They earn 20%</text><text x="352" y="359">You earn 5%</text></svg>
+</section>
+<section class="band" id="sums" style="padding-top:0"><div class="head"><h2>Work out an example</h2><p class="lead">Move the sliders. This is arithmetic on the proposed prices and says nothing about what you are likely to earn.</p></div>
+<div class="calc"><div class="stack" style="justify-items:stretch">
+<label class="field">Plan they choose<select id="p-plan"><option value="starter">Starter, ₹499</option><option value="growth" selected>Growth, ₹899</option><option value="pro">Pro, ₹1,799</option></select></label>
+<label class="field"><span>Businesses you referred: <b id="v1"></b></span><input type="range" id="r1" min="0" max="50" value="5"></label>
+<label class="field"><span>Partners you introduced: <b id="v2"></b></span><input type="range" id="r2" min="0" max="20" value="2"></label>
+<label class="field"><span>Businesses each of them referred: <b id="v3"></b></span><input type="range" id="r3" min="0" max="20" value="3"></label></div>
+<div class="stack"><div><output id="total" for="r1 r2 r3 p-plan"></output>a month, before tax</div><table><tbody><tr><th scope="row">From your businesses, 20%</th><td id="t1"></td></tr><tr><th scope="row">From your partners' businesses, 5%</th><td id="t2"></td></tr></tbody></table><p class="muted" id="none">Nothing is added for the number of partners alone. If they refer no businesses, the second line is zero.</p></div></div></section>
+<section class="band" style="padding-top:0"><div class="head"><h2>The rules</h2></div><div class="pair"><article><h3>What pays</h3><p>A subscription that a real business has paid for, counted without GST. Commission starts once the refund period is over and stops when the business leaves.</p><p>There are two levels and no more. A third person down the line earns you nothing.</p></article>
+<article><h3>What never pays</h3><p>Signing up partners, joining fees, starter kits and buying a plan for yourself. Partners don't need a subscription to take part.</p><p>Partners may not write reviews for a business they referred, or offer customers anything for one.</p></article></div></section>
+<section class="band" style="padding-top:0"><div class="split"><div class="stack"><h2>Your referral link</h2><p>A business that opens this link is recorded under the partner code. Try it, then look at Plan and billing in the dashboard.</p></div><div class="stack" style="justify-items:stretch"><label class="field">Partner code<input type="text" id="code" value="DEMO20" maxlength="20" autocomplete="off"></label><p class="err" id="codeerr" role="alert" hidden>Use 2 to 20 letters, numbers or hyphens.</p><div class="sample" style="overflow-wrap:anywhere" id="link"></div><button class="btn" id="copylink" type="button">Copy link</button><p id="copied" role="status"></p></div></div></section>
+</div></main>
+<footer class="foot"><div class="wrap">
+<div><a class="logo" href="index.html">Few Words</a><p>This is a demo. No payments are taken and the businesses in it are samples.</p></div>
+<nav aria-label="Footer"><a href="review.html">Try it as a customer</a><a href="dashboard.html">Business dashboard</a><a href="partners.html">Partners</a><a href="about.html">About this demo and privacy</a></nav>
+<p class="fine">Google is a trademark of Google LLC. Few Words is not connected to or endorsed by Google.</p>
+</div></footer>
+</body>
+</html>

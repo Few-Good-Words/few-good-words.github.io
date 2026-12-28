@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Few Words: Google reviews in your customers' own words</title>
+<meta name="description" content="A QR code for shops, salons and cafes in India. Customers tap what they want to mention, finish the sentences and post on Google.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Few Words: Google reviews in your customers' own words">
+<meta property="og:description" content="A QR code for shops, salons and cafes in India. Customers tap what they want to mention, finish the sentences and post on Google.">
+<meta property="og:image" content="https://fewwords-app.github.io/assets/img/share.png">
+<meta property="og:url" content="https://fewwords-app.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})()</script>
+<script src="assets/vendor/qrcode.js" defer></script>
+<script src="assets/data.js" defer></script>
+<script src="assets/core.js" defer></script>
+<script src="assets/home.js" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="var(--brand)" d="M8 2h16a6 6 0 0 1 6 6v11a6 6 0 0 1-6 6H15l-7 6v-6a6 6 0 0 1-6-6V8a6 6 0 0 1 6-6z"/><path stroke="#fff" stroke-width="3" stroke-linecap="round" d="M9 10.500h14M9 17h8"/></svg>Few Words</a>
+<nav id="nav" aria-label="Main"><a href="index.html#how">How it works</a><a href="index.html#styles">Review styles</a><a href="index.html#plans">Plans</a><a href="partners.html">Partners</a><a href="about.html">About this demo</a><a class="small-only" href="dashboard.html">Open dashboard</a></nav>
+<button class="round" type="button" data-theme-switch aria-label="Use dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+<a class="btn small" href="dashboard.html">Open dashboard</a>
+<button class="round burger" type="button" data-menu aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></svg></button>
+</div></header>
+<main id="main">
+<div class="wrap"><div class="hero">
+<div class="copy">
+<h1 class="rise" style="--i:0">Google reviews in your customers' own words</h1>
+<p class="lead rise" style="--i:1">They scan the code at your counter, tap what they want to mention and finish a sentence or two. Then they post it on Google themselves.</p>
+<div class="actions rise" style="--i:2"><a class="btn" href="review.html">Try it as a customer</a><a class="btn plain" href="dashboard.html">Open the dashboard</a></div>
+</div>
+<div class="stage rise" style="--i:3" aria-hidden="true">
+<div class="stand"><strong>How was your visit?</strong><div id="heroqr"></div><small>Scan to leave a Google review</small></div>
+<div class="phone" id="phone"><b>How was your visit to Demo Cafe?</b>
+<div class="chips"><span>Coffee and tea</span><span>Food</span><span>Service</span><span>Price</span><span>Waiting time</span></div>
+<div class="line"><i>My drink was</i> <span data-type="strong, just how I like it"></span></div>
+<div class="line"><i>The wait was</i> <span data-type="about ten minutes, bit long"></span></div>
+<div class="go">Copy and open Google</div></div>
+</div></div></div>
+
+<section class="band" id="how"><div class="wrap">
+<div class="head"><h2>How a visit becomes a review</h2></div>
+<ol class="steps reveal">
+<li><span>1</span><h3>Scan</h3><p>The code sits on the counter, the bill or the table. It opens a page in the browser, with no app and no sign-in.</p></li>
+<li><span>2</span><h3>Tap</h3><p>The customer picks topics such as service, price or waiting time. Good and bad experiences go through the same steps.</p></li>
+<li><span>3</span><h3>Write</h3><p>Short sentence openings help them get going, in English or Hindi. They can change every word.</p></li>
+<li><span>4</span><h3>Post</h3><p>The text is copied and Google's own review form opens. They choose the stars there, paste and post.</p></li>
+</ol></div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="head"><h2>Topics that fit the business</h2><p class="lead">Start from a list for your trade, then switch topics on and off.</p></div>
+<div class="types">
+<article class="type reveal"><img src="assets/img/cafe.webp" width="960" height="640" loading="lazy" alt="Milk being poured into a cup of coffee"><h3>Cafes and restaurants</h3><div class="chips"><span>Coffee and tea</span><span>Food</span><span>Seating</span><span>Waiting time</span></div><a href="review.html?t=cafe&amp;n=Demo+Cafe">Try the cafe page</a></article>
+<article class="type reveal"><img src="assets/img/salon.webp" width="678" height="900" loading="lazy" alt="A row of red chairs in a hair salon"><h3>Salons and barbers</h3><div class="chips"><span>Haircut</span><span>Colour</span><span>Advice</span><span>Cleanliness</span></div><a href="review.html?t=salon&amp;n=Demo+Salon">Try the salon page</a></article>
+<article class="type reveal"><img src="assets/img/shop.webp" width="960" height="640" loading="lazy" alt="Customers at the counter of a busy food shop"><h3>Shops</h3><div class="chips"><span>Range</span><span>Quality</span><span>Service</span><span>Parking</span></div><a href="review.html?t=shop&amp;n=Demo+Shop">Try the shop page</a></article>
+</div></div></section>
+
+<section class="band" id="styles" style="padding-top:0"><div class="wrap">
+<div class="head"><h2>Two review styles</h2><p class="lead">You choose how much help customers get. More help is quicker for them and carries more risk for your Google profile.</p></div>
+<div class="pair">
+<article class="reveal"><h3>Own words</h3><p>The customer taps topics and finishes the sentence openings.</p>
+<div class="sample"><span>The service was <span class="blank">&nbsp;</span></span><span>The wait was <span class="blank">&nbsp;</span></span></div>
+<p>Every review reads differently because the customer wrote it. Included in every plan and switched on by default.</p>
+<div class="note calm"><strong>Lower risk.</strong> The topics are neutral and nobody is asked to say anything in particular. Google has not approved this or any other review tool.</div>
+<a href="review.html?s=own">Try own words</a></article>
+<article class="reveal"><h3>Drafted review</h3><p>The customer marks each topic good or could be better. A short draft appears, which they edit and confirm.</p>
+<div class="sample"><span>Good coffee, served hot. It took longer than I was told.</span></div>
+<p>Fastest for the customer. Included from the Growth plan, and off until you switch it on.</p>
+<div class="note"><strong>Higher risk.</strong> Google says businesses should not ask for specific content in reviews, and does not allow the same content to be posted repeatedly. If it decides reviews break its rules it can remove them, stop new ones for a time, or show a warning on your profile. <a style="color:inherit" href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener">Read Google's policy</a></div>
+<a href="review.html?s=draft">Try a drafted review</a></article>
+</div></div></section>
+
+<section class="band" id="plans" style="padding-top:0"><div class="wrap">
+<div class="head"><h2>Plans</h2><p class="lead">Priced by how many topics, languages and locations you need. These are proposed prices for the demo, per month, before GST.</p></div>
+<div class="scroll" tabindex="0" role="region" aria-label="Plan comparison"><table class="plans">
+<thead><tr><td></td><th scope="col">Starter<small>₹499 a month</small></th><th scope="col">Growth<small>₹899 a month</small></th><th scope="col">Pro<small>₹1,799 a month</small></th></tr></thead>
+<tbody>
+<tr><th scope="row">Topics customers can tap</th><td>4</td><td>8</td><td>16, including 8 you write</td></tr>
+<tr><th scope="row">Review styles</th><td>Own words</td><td>Own words and drafted</td><td>Own words and drafted</td></tr>
+<tr><th scope="row">Languages</th><td>English</td><td>English and Hindi</td><td>English and Hindi</td></tr>
+<tr><th scope="row">Locations</th><td>1</td><td>1</td><td>3</td></tr>
+<tr><th scope="row">Scan counts and printable code</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+</tbody></table></div>
+<p style="margin-top:28px"><a class="btn" href="dashboard.html#plan">Compare plans in the dashboard</a></p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap split">
+<div class="stack reveal"><h2>Know a business that needs this?</h2><p class="lead">Refer one and earn 20% of its subscription for as long as it pays. If someone you introduced refers a business, you earn 5% of that one too.</p><p>Joining is free and there are two levels. Commission comes only from subscriptions that businesses have paid.</p><a class="btn" href="partners.html">See how partners earn</a></div>
+<svg class="levels reveal" viewBox="0 0 640 400" role="img" aria-label="You earn 20 percent from a business you refer and 5 percent from a business referred by a partner you introduced"><path d="M150 82H330"/><path d="M110 122V278"/><path d="M190 318H330"/><path d="M150 122C190 220 360 150 440 278" stroke-dasharray="7 8"/><rect x="30" y="42" width="160" height="80" rx="18" fill="var(--brand)"/><text class="t w" x="110" y="89" text-anchor="middle">You</text><rect x="30" y="278" width="160" height="80" rx="18" fill="var(--tint)"/><text class="t" x="110" y="314" text-anchor="middle">Partner</text><text x="110" y="338" text-anchor="middle">you introduced</text><rect x="330" y="42" width="280" height="80" rx="18" fill="var(--surface)" stroke="var(--line)"/><text class="t" x="352" y="78">Business you referred</text><text x="352" y="103">You earn 20% of what it pays</text><rect x="330" y="278" width="280" height="96" rx="18" fill="var(--surface)" stroke="var(--line)"/><text class="t" x="352" y="312">Business they referred</text><text x="352" y="336">They earn 20%</text><text x="352" y="359">You earn 5%</text></svg>
+
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+<div class="head"><h2>Questions</h2></div>
+<details><summary>Can unhappy customers leave a review too?</summary><p>Yes. Everyone sees the same page and the same link to Google. Google does not allow businesses to ask only happy customers, so there is no setting for it.</p></details>
+<details><summary>Can I offer a discount for a review?</summary><p>No. Google bans payment, discounts and free goods in exchange for reviews. Please don't add an offer next to the code.</p></details>
+<details><summary>Does the count show how many reviews were posted?</summary><p>It shows scans, finished texts and visits to Google. Google doesn't report back whether somebody pressed Post, so compare the count with the reviews on your profile.</p></details>
+<details><summary>What happens to printed codes if I stop paying?</summary><p>They keep working as a plain link to your Google review form. The topics, languages and counts stop until you renew.</p></details>
+<details><summary>Can the business read what a customer writes?</summary><p>Only once it is on Google. The business sees counts and which topics were tapped.</p></details>
+</div></section>
+</main>
+<a class="round totop" href="#main" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+<footer class="foot"><div class="wrap">
+<div><a class="logo" href="index.html">Few Words</a><p>This is a demo. No payments are taken and the businesses in it are samples.</p></div>
+<nav aria-label="Footer"><a href="review.html">Try it as a customer</a><a href="dashboard.html">Business dashboard</a><a href="partners.html">Partners</a><a href="about.html">About this demo and privacy</a></nav>
+<p class="fine">Google is a trademark of Google LLC. Few Words is not connected to or endorsed by Google.</p>
+</div></footer>
+</body>
+</html>

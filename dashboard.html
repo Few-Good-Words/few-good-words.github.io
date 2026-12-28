@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Business dashboard, Few Words</title>
+<meta name="description" content="Set up the review page, print the QR code and follow the counts.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Business dashboard, Few Words">
+<meta property="og:description" content="Set up the review page, print the QR code and follow the counts.">
+<meta property="og:image" content="https://fewwords-app.github.io/assets/img/share.png">
+<meta property="og:url" content="https://fewwords-app.github.io/dashboard.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})()</script>
+<script src="assets/vendor/qrcode.js" defer></script>
+<script src="assets/data.js" defer></script>
+<script src="assets/core.js" defer></script>
+<script src="assets/dashboard.js" defer></script>
+</head>
+<body class="">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="var(--brand)" d="M8 2h16a6 6 0 0 1 6 6v11a6 6 0 0 1-6 6H15l-7 6v-6a6 6 0 0 1-6-6V8a6 6 0 0 1 6-6z"/><path stroke="#fff" stroke-width="3" stroke-linecap="round" d="M9 10.500h14M9 17h8"/></svg>Few Words</a>
+<nav id="nav" aria-label="Main"><a href="index.html#how">How it works</a><a href="index.html#styles">Review styles</a><a href="index.html#plans">Plans</a><a href="partners.html">Partners</a><a href="about.html">About this demo</a><a class="small-only" href="dashboard.html">Open dashboard</a></nav>
+<button class="round" type="button" data-theme-switch aria-label="Use dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+<a class="btn small" href="dashboard.html">Open dashboard</a>
+<button class="round burger" type="button" data-menu aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></svg></button>
+</div></header>
+<main id="main" class="wrap">
+<div class="gate" id="gate"><h1>Open the sample account</h1><p class="lead">You'll be signed in as a sample business. Change anything you like: it is saved in this browser only.</p><button class="btn" id="enter" type="button">Continue as Demo Cafe</button><p class="muted">The live version will use Google sign-in or a code sent to a phone.</p></div>
+<div class="app" id="app" hidden>
+<nav class="side" aria-label="Dashboard"><a href="#overview">Overview</a><a href="#page">Review page</a><a href="#code">QR code</a><a href="#plan">Plan and billing</a></nav>
+<div>
+<section class="view" data-view="overview"><div class="stack"><h1 id="hello" tabindex="-1"></h1><p class="muted">Last 14 days. Sample figures, plus anything you do in this browser.</p></div>
+<div class="note" id="late" hidden><strong>Payment is overdue.</strong> Your printed codes now open a plain link to Google. <a style="color:inherit" href="#plan">Go to billing</a></div>
+<div class="nums"><div><b id="n1"></b>scans</div><div><b id="n2"></b>texts finished</div><div><b id="n3"></b>went on to Google</div></div>
+<div><h2 style="margin-bottom:18px">Scans per day</h2><div class="chart" id="chart"></div><div class="chartfoot"><span id="from"></span><span id="tip" aria-live="polite" style="color:var(--ink);font-weight:600"></span><span>Today</span></div></div>
+<div><h2 style="margin-bottom:18px">What customers mention</h2><ul class="ranks" id="ranks"></ul></div>
+<p class="muted">Google doesn't report whether a review was posted. Compare these counts with the reviews on your profile.</p></section>
+<section class="view" data-view="page" hidden><h1 tabindex="-1">Review page</h1><div class="edit"><form class="form" id="form" novalidate>
+<label class="field">Business name<input type="text" id="f-name" maxlength="60" required></label>
+<label class="field">Type of business<select id="f-type"></select></label>
+<label class="field">Google review link or Place ID<input type="text" id="f-google" placeholder="https://g.page/r/..." autocomplete="off"><small>In Google Business Profile choose "Ask for reviews" and copy the link. You can leave this empty in the demo.</small><span class="err" id="e-google" role="alert" hidden>That isn't a Google review link. It should start with https://g.page/r/ or https://search.google.com/local/writereview</span></label>
+<fieldset><legend>Review style</legend>
+<label class="check choice"><input type="radio" name="style" value="own"><span><b>Own words</b>Customers finish short sentence openings. Lower risk.</span></label>
+<label class="check choice" id="c-draft"><input type="radio" name="style" value="draft"><span><b>Drafted review</b><span id="draftinfo">Customers get a draft to edit. Quicker, with a higher risk to your Google profile.</span></span></label>
+<div class="note" id="risk" hidden><p>Google says businesses should not ask for specific content in reviews. It can remove reviews, stop new ones for a time or show a warning on your profile.</p><label class="check" style="margin-top:12px"><input type="checkbox" id="f-accept"><span>I understand the risk and want to use drafts</span></label><p class="err" id="e-accept" role="alert" hidden style="margin-top:8px;color:inherit">Tick this box to use drafts, or choose Own words.</p></div></fieldset>
+<fieldset><legend>Topics <span class="hint" id="limit"></span></legend><div class="chips" id="f-topics"></div>
+<div id="customrow" hidden><label class="field">Add your own topic<input type="text" id="f-custom" maxlength="30" placeholder="Live music"></label><button class="btn plain" id="addcustom" type="button" style="margin-top:10px">Add topic</button></div><p class="err" id="e-topics" role="alert" hidden></p></fieldset>
+<button class="btn" type="submit" style="justify-self:start">Save changes</button></form>
+<div class="preview"><h2>Preview</h2><iframe id="frame" title="Preview of the customer page"></iframe></div></div></section>
+<section class="view" data-view="code" hidden><h1 tabindex="-1">QR code</h1><div class="qrbox"><div class="code" id="qr"></div><div class="stack"><p class="lead">Print it for the counter, the table or the bill. Scan it with a phone to see your page.</p><div class="rowbtns"><button class="btn" id="print" type="button">Print a counter card</button><button class="btn plain" id="png" type="button">Download PNG</button><button class="btn plain" id="svg" type="button">Download SVG</button></div><button class="linkbtn" id="copylink" type="button">Copy the page link</button><a id="openpage" href="review.html">Open the page here</a><p class="muted">In this demo your settings are stored inside the code, so print it again after changes. Live codes will hold a short address that never changes.</p></div></div></section>
+<section class="view" data-view="plan" hidden><h1 tabindex="-1">Plan and billing</h1><div class="planpick" id="plans"></div><p id="refline" class="note calm" hidden></p>
+<div class="stack"><h2>If a payment fails</h2><p>Printed codes stay useful: they become a plain link to your Google review form until you renew.</p><label class="check"><input type="checkbox" id="overdue"><span>Show the account as overdue</span></label><a id="lapsed" href="review.html?lapsed=1">See what customers get</a></div>
+<div class="stack"><h2>Start again</h2><button class="btn plain" id="reset" type="button">Clear my demo changes</button></div></section>
+</div></div></main>
+<div class="toast" id="toast" role="status"></div>
+<footer class="foot"><div class="wrap">
+<div><a class="logo" href="index.html">Few Words</a><p>This is a demo. No payments are taken and the businesses in it are samples.</p></div>
+<nav aria-label="Footer"><a href="review.html">Try it as a customer</a><a href="dashboard.html">Business dashboard</a><a href="partners.html">Partners</a><a href="about.html">About this demo and privacy</a></nav>
+<p class="fine">Google is a trademark of Google LLC. Few Words is not connected to or endorsed by Google.</p>
+</div></footer>
+</body>
+</html>
