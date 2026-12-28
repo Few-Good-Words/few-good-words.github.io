@@ -47,7 +47,7 @@ document.addEventListener("DOMContentLoaded", function () {
     $("risk").hidden = styleNow() !== "draft"; chips(); preview();
   }
   document.querySelectorAll("[name=style]").forEach(function (r) { r.onchange = function () { $("risk").hidden = styleNow() !== "draft"; preview(); }; });
-  $("f-type").onchange = function () { topics = TYPES[this.value].topics.slice(0, Math.min(6, PLANS[s.plan].topics - custom.length)); if (/^Demo (Cafe|Salon|Shop)$/.test($("f-name").value)) $("f-name").value = TYPES[this.value].name; $("e-topics").hidden = true; chips(); preview(); };
+  $("f-type").onchange = function () { topics = TYPES[this.value].topics.slice(0, Math.min(6, PLANS[s.plan].topics - custom.length)); if (/^Demo (Cafe|Salon|Shop|Restaurant|Hotel|Garage|Gym)$/.test($("f-name").value)) $("f-name").value = TYPES[this.value].name; $("e-topics").hidden = true; chips(); preview(); };
   $("f-name").onchange = preview;
   $("addcustom").onclick = function () {
     var v = $("f-custom").value.replace(/[|]/g, " ").trim(), plan = PLANS[s.plan]; if (!v) return warn("Type a topic first.");

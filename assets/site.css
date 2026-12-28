@@ -1,6 +1,6 @@
 @font-face{font-family:Anek;src:url(fonts/anek-latin.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F,U+2122,U+2212}
-@font-face{font-family:Anek;src:url(fonts/anek-latin-ext.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02FF,U+20A0-20C0}
-@font-face{font-family:Anek;src:url(fonts/anek-devanagari.woff2) format("woff2");font-weight:100 800;font-display:swap;unicode-range:U+0900-097F,U+200C-200D,U+20B9,U+25CC}
+@font-face{font-family:Anek;src:url(fonts/anek-latin-ext.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02FF,U+20A0-20C0}
+@font-face{font-family:Anek;src:url(fonts/anek-devanagari.woff2) format("woff2");font-weight:100 800;font-stretch:75% 125%;font-display:swap;unicode-range:U+0900-097F,U+200C-200D,U+25CC}
 :root{--bg:#fbf5f8;--surface:#fff;--ink:#241920;--muted:#66545f;--line:#e6d5de;--brand:#b5124f;--brand-deep:#8f0d3e;--brand-text:#a90f49;--tint:#f8e3ec;--warn:#7a4a00;--warn-bg:#fff1d6;--ok:#1d6b3f;color-scheme:light}
 [data-theme=dark]{--bg:#1c1819;--surface:#282224;--ink:#f7eff2;--muted:#c3b1ba;--line:#463a40;--brand:#c4175a;--brand-deep:#9d1047;--brand-text:#ff94b9;--tint:#43222f;--warn:#ffd48a;--warn-bg:#3d3019;--ok:#8fd6ab;color-scheme:dark}
 *,*::before,*::after{box-sizing:border-box}
@@ -113,6 +113,7 @@ fieldset{border:0;padding:0;margin:0;display:grid;gap:14px}legend{font-weight:60
 .guest main{width:min(560px,100% - 36px);margin-inline:auto;padding-block:22px 40px;display:grid;gap:26px;flex:1;align-content:start}
 .guest h1{font-size:clamp(2.1rem,9vw,2.9rem)}
 .guest .topline{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:600}
+.lang [lang=hi]{font-family:"Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",sans-serif}
 .lang{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface)}
 .lang button{border:0;background:none;padding:9px 16px;cursor:pointer;min-height:44px}.lang [aria-pressed=true]{background:var(--tint);font-weight:700}
 .demo-strip{max-width:none;background:var(--tint);text-align:center;padding:9px 16px;font-size:1rem}

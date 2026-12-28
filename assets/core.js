@@ -36,6 +36,18 @@
     } catch (e) { /* not an address */ }
     return "";
   }
+  /* A printed code carries a short form of the Google link, so it still works when the database doesn't answer. */
+  function shortLink(url) {
+    var u = googleLink(url), m;
+    if ((m = u.match(/^https:\/\/g\.page\/r\/([\w-]+)/))) return "g" + m[1];
+    if ((m = u.match(/[?&]placeid=([\w-]+)/))) return "p" + m[1];
+    if ((m = u.match(/^https:\/\/maps\.app\.goo\.gl\/([\w-]+)/))) return "m" + m[1];
+    return "";
+  }
+  function longLink(s) {
+    var m = /^([gpm])([\w-]{6,80})$/.exec(s || ""); if (!m) return "";
+    return m[1] === "g" ? "https://g.page/r/" + m[2] + "/review" : m[1] === "p" ? "https://search.google.com/local/writereview?placeid=" + m[2] : "https://maps.app.goo.gl/" + m[2];
+  }
   function pageUrl(s, extra) {
     var q = new URLSearchParams({ t: s.type, n: s.name, s: s.style, p: s.plan, k: s.topics.join(".") });
     if (s.custom.length) q.set("x", s.custom.join("|"));
@@ -67,7 +79,7 @@
     return navigator.clipboard.writeText(text).then(function () { return true; }, old);
   }
   function rupees(n) { return "₹" + Math.round(n).toLocaleString("en-IN"); }
-  window.App = { load: load, save: save, reset: reset, count: count, today: today, googleLink: googleLink, pageUrl: pageUrl, qrSvg: qrSvg, qrPng: qrPng, copy: copy, rupees: rupees };
+  window.App = { load: load, save: save, reset: reset, count: count, today: today, googleLink: googleLink, shortLink: shortLink, longLink: longLink, pageUrl: pageUrl, qrSvg: qrSvg, qrPng: qrPng, copy: copy, rupees: rupees };
 
   var ref = new URLSearchParams(location.search).get("ref");
   if (ref && /^[\w-]{2,20}$/.test(ref)) { var st = load(); st.ref = ref; save(st); }

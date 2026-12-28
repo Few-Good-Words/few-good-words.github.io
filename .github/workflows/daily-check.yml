@@ -1,0 +1,23 @@
+# Opens the customer page and asks the database for a code that doesn't exist. GitHub emails the repository owner when a run fails.
+name: Daily check
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions: {}
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Customer page and database answer
+        run: |
+          set -euo pipefail
+          site=https://few-good-words.github.io
+          page=$(curl -fsSL --retry 4 --retry-all-errors --retry-delay 20 "$site/s/")
+          for file in site.css data.js core.js review.js review-live.js; do curl -fsS --retry 3 --retry-all-errors -o /dev/null "$site/assets/$file"; done
+          api=$(sed -n "s/.*data-api='\([^']*\)'.*/\1/p" <<< "$page")
+          key=$(sed -n "s/.*data-key='\([^']*\)'.*/\1/p" <<< "$page")
+          answer=$(curl -fsS --retry 4 --retry-all-errors --retry-delay 20 -X POST "$api/rest/v1/rpc/get_shop" -H "apikey: $key" -H "Content-Type: application/json" -d '{"p_code":"zzzzzzz"}')
+          echo "Database answered: $answer"
+          test "$answer" = "null"
