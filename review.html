@@ -25,19 +25,21 @@
 <main id="main">
 <div class="topline"><span id="biz"></span><div class="lang" id="lang" role="group" aria-label="Language"><button type="button" data-l="en" lang="en">English</button><button type="button" data-l="hi" lang="hi">हिन्दी</button></div></div>
 <h1 id="title"></h1>
-<div id="tool" class="answers" style="gap:26px">
-<div class="answers"><p id="ask" class="lead"></p><div class="chips" id="topics"></div></div>
+<div id="tool">
+<p id="ask" class="lead"></p><div id="topics"></div>
 <div class="answers" id="answers" hidden></div>
-<button class="btn" id="make" type="button" hidden></button>
 <div class="answers" id="result" hidden>
-<label class="field"><span id="editlabel"></span><textarea id="text" maxlength="1500"></textarea></label>
+<label class="field" id="textbox"><span id="editlabel"></span><textarea id="text" maxlength="1500"></textarea></label>
+<p class="hint" id="mic"></p>
 <button class="linkbtn" id="again" type="button"></button>
-<label class="check"><input type="checkbox" id="mine"><span id="minelabel"></span></label>
 <p class="err" id="err" role="alert" hidden></p>
+<p id="match"></p>
 <button class="btn" id="copy" type="button"></button></div>
 </div>
-<div class="skipline"><span id="skiptext"></span><button class="linkbtn" id="skip" type="button"></button><span class="muted" id="private"></span></div>
+<div class="stars"><button class="btn" id="skip" type="button"></button><p class="hint" id="skiptext"></p></div>
+<p class="foothint"><span id="private"></span></p>
 </main>
-<dialog id="done" aria-labelledby="donehead"><div><h2 id="donehead" style="font-size:1.8rem"></h2><ol id="donesteps"></ol><p class="note calm" id="demonote"></p><a class="btn" id="open" target="_blank" rel="noopener noreferrer"></a><button class="btn plain" id="close" type="button"></button></div></dialog>
+<div class="leaving" id="go" role="status" hidden><div><h2 id="gohead"></h2><p class="lead" id="gotext"></p></div></div>
+<dialog id="done" aria-labelledby="donehead"><div><h2 id="donehead" style="font-size:1.8rem"></h2><textarea id="manual" readonly hidden></textarea><ol id="donesteps"></ol><p class="note calm" id="demonote"></p><a class="btn" id="open" target="_blank" rel="noopener noreferrer"></a><button class="btn plain" id="close" type="button"></button></div></dialog>
 </body>
 </html>

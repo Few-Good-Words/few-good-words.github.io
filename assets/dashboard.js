@@ -16,6 +16,7 @@ document.addEventListener("DOMContentLoaded", function () {
       var b = document.createElement("button"), i = document.createElement("i"), t = nice(x.d) + ": " + x.scan + " scans"; b.type = "button"; b.setAttribute("aria-label", t); i.style.height = x.scan / max * 100 + "%";
       b.onmouseenter = b.onfocus = function () { $("tip").textContent = t; }; b.append(i); return b;
     }));
+    $("busy").replaceChildren(Stats.busy(Stats.sample(14).hours));
     var rows = s.topics.map(function (k, i) { return [title(k), (TAPS[i] || 3) + (s.tapped[k] || 0)]; }).concat(s.custom.map(function (c, i) { return [c, s.tapped["own" + i] || 0]; })).sort(function (a, b) { return b[1] - a[1]; });
     var top = rows.length ? Math.max(1, rows[0][1]) : 1;
     $("ranks").replaceChildren.apply($("ranks"), rows.map(function (r) { var li = document.createElement("li"), a = document.createElement("b"), m = document.createElement("div"), sp = document.createElement("span"), e = document.createElement("em"); a.textContent = r[0]; sp.style.cssText = "display:block;width:" + r[1] / top * 100 + "%"; m.append(sp); e.textContent = r[1]; li.append(a, m, e); return li; }));
@@ -43,7 +44,7 @@ document.addEventListener("DOMContentLoaded", function () {
     $("f-type").replaceChildren.apply($("f-type"), Object.keys(TYPES).map(function (k) { return new Option(TYPES[k].label, k, false, k === s.type); }));
     document.querySelector("[name=style][value=" + (plan.draft ? s.style : "own") + "]").checked = true;
     document.querySelector("[name=style][value=draft]").disabled = !plan.draft; $("c-draft").classList.toggle("off", !plan.draft);
-    $("draftinfo").textContent = plan.draft ? "Customers get a draft to edit. Quicker, with a higher risk to your Google profile." : "Included from the Growth plan.";
+    $("draftinfo").textContent = plan.draft ? "Customers tap short choices and the review appears. Quicker, with a higher risk to your Google profile." : "Included from the Growth plan.";
     $("risk").hidden = styleNow() !== "draft"; chips(); preview();
   }
   document.querySelectorAll("[name=style]").forEach(function (r) { r.onchange = function () { $("risk").hidden = styleNow() !== "draft"; preview(); }; });

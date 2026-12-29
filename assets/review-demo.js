@@ -6,6 +6,6 @@ document.addEventListener("DOMContentLoaded", function () {
   startReview({
     name: (q.get("n") || TYPES[type].name).slice(0, 60), type: type, style: q.get("s") === "draft" && plan.draft ? "draft" : "own", keys: keys, custom: custom, langs: plan.langs,
     google: App.googleLink(q.get("g")), lapsed: q.has("lapsed") || (!preview && q.has("mine") && App.load().overdue),
-    count: function (kind, topics) { if (!preview) App.count(kind, (topics || []).map(function (t) { return t.id; })); }
+    count: function (kind, topics) { if (!preview && kind !== "direct") App.count(kind, (topics || []).map(function (t) { return t.id; })); }
   });
 });

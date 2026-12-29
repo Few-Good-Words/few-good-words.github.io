@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shop account, Few Good Words</title>
+<meta name="description" content="See your scans, your busiest review times and your printable codes.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Shop account, Few Good Words">
+<meta property="og:description" content="See your scans, your busiest review times and your printable codes.">
+<meta property="og:image" content="https://few-good-words.github.io/assets/img/share.png">
+<meta property="og:url" content="https://few-good-words.github.io/account.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preconnect" href="https://izqopsxdtgbldgbhhrlk.supabase.co" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>(function(){var t;try{t=localStorage.getItem("theme")}catch(e){}document.documentElement.dataset.theme=t||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light")})()</script>
+<script src="assets/vendor/qrcode.js" defer></script>
+<script src="assets/data.js" defer></script>
+<script src="assets/core.js" defer></script>
+<script src="assets/stats.js" defer></script>
+<script src="assets/print.js" defer></script>
+<script src="assets/account.js" defer></script>
+</head>
+<body class="" data-api='https://izqopsxdtgbldgbhhrlk.supabase.co' data-key='sb_publishable_vo9rJnrAlKGXGDabbChJ5g_6_1ioEuS' data-url='https://few-good-words.github.io'>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar"><div class="wrap">
+<a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="var(--brand)" fill-rule="evenodd" d="M10 1h12a7 7 0 0 1 7 7v12a7 7 0 0 1-7 7h-7.500l-5.300 4.200A1 1 0 0 1 7.600 30.400V26.600A7 7 0 0 1 3 20V8a7 7 0 0 1 7-7zM10.500 5.200a3.300 3.300 0 0 0-3.300 3.300v11a3.300 3.300 0 0 0 3.300 3.300h11a3.300 3.300 0 0 0 3.300-3.300v-11a3.300 3.300 0 0 0-3.300-3.300z"/><rect x="11" y="9" width="10" height="10" rx="2.500" fill="var(--brand)"/></svg>Few Good Words</a>
+<nav id="nav" aria-label="Main"><a href="index.html#how">How it works</a><a href="index.html#styles">Review styles</a><a href="index.html#plans">Plans</a><a href="partners.html">Partners</a><a href="about.html">About this demo</a><a class="small-only" href="account.html">Shop sign-in</a></nav>
+<button class="round" type="button" data-theme-switch aria-label="Use dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+<a class="btn small" href="account.html">Shop sign-in</a>
+<button class="round burger" type="button" data-menu aria-controls="nav" aria-expanded="false" aria-label="Menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></svg></button>
+</div></header>
+<main id="main" class="wrap">
+<div class="gate" id="signin"><h1>Sign in to your shop</h1>
+<form class="form" id="mailform" style="width:100%" novalidate><p class="lead">Enter the email you gave us. We'll send you a code, so there's no password to remember.</p><label class="field">Email<input type="text" inputmode="email" id="mail" autocomplete="email"></label><p class="err" id="e-mail" role="alert" hidden></p><button class="btn" type="submit" style="justify-self:start">Send me a code</button></form>
+<form class="form" id="codeform" style="width:100%" hidden novalidate><p class="lead" id="sentto"></p><label class="field">Code<input type="text" inputmode="numeric" id="code" autocomplete="one-time-code" maxlength="12"></label><p class="err" id="e-code" role="alert" hidden></p><button class="btn" type="submit" style="justify-self:start">Sign in</button><button class="linkbtn" id="other" type="button">Use another email or get a new code</button></form>
+<p class="muted">Not with us yet? <a href="account.html?sample">See a sample account</a> or write to <a href="mailto:fewgoodwordss@gmail.com">fewgoodwordss@gmail.com</a>.</p></div>
+<div id="account" class="view" style="padding-block:32px 80px" hidden>
+<p class="note calm" id="samplenote" hidden>This is a sample account. Demo Cafe doesn't exist and its figures are invented.</p>
+<p class="err" id="e-load" role="alert" hidden></p>
+<div id="noshop" class="stack" hidden><h1>No shop here yet</h1><p class="lead">This email isn't linked to a shop. Write to <a href="mailto:fewgoodwordss@gmail.com">fewgoodwordss@gmail.com</a> and we'll sort it out.</p></div>
+<div id="shopview" class="view"><div class="accounthead"><h1 id="hello"></h1><label class="field" id="pickrow" hidden>Shop<select id="pick"></select></label><label class="field">Period<select id="span"><option value="7">Last 7 days</option><option value="28" selected>Last 28 days</option><option value="90">Last 90 days</option></select></label></div>
+<p class="note" id="off" hidden>This shop is switched off. Its code opens a plain link to Google and nothing is counted.</p>
+<div id="stats" class="view"></div>
+<section id="files" class="stack wide"><h2>Your printable code</h2><div class="qrbox"><canvas id="card" role="img" aria-label="Preview of your counter card"></canvas><div class="stack"><div class="rowbtns"><button class="btn" id="d-card" type="button">Download A5 card</button><button class="btn plain" id="d-small" type="button">4 small cards on A4</button><button class="btn plain" id="d-poster" type="button">A4 poster</button><button class="btn plain" id="d-png" type="button">Code only</button><button class="btn plain" id="d-rules" type="button">Google's rules</button></div><label class="check"><input type="checkbox" id="light"><span>Use less ink</span></label><p class="muted">Print at 100% size and try the code with your own phone first. That counts as one scan.</p></div></div></section>
+<p><a id="page" target="_blank" rel="noopener">Open your customer page</a></p>
+<section class="stack"><h2>Plan and payment</h2><p id="paytext"></p><div class="rowbtns" id="plans"></div><p class="err" id="e-pay" role="alert" hidden></p><button class="linkbtn" id="cancel" type="button" hidden>Cancel the monthly payment</button></section>
+</div><p><button class="btn plain small" id="out" type="button">Sign out</button></p></div></main>
+<dialog id="sure" aria-labelledby="surehead"><div><h2 id="surehead" style="font-size:1.8rem">Cancel the monthly payment?</h2><p>No more payments will be taken. Everything works until the end of the time you've paid for. After that your printed code opens a plain link to Google.</p><button class="btn" id="yes" type="button">Cancel the payment</button><button class="btn plain" id="no" type="button">Keep it</button></div></dialog>
+<footer class="foot"><div class="wrap">
+<div><a class="logo" href="index.html">Few Good Words</a><p>We are getting ready to test with 10 shops in India. The businesses in the demo are samples.</p><p style="margin-top:12px"><a href="mailto:fewgoodwordss@gmail.com">fewgoodwordss@gmail.com</a><br><a href="https://www.instagram.com/fewgoodwords_/" rel="noopener">@fewgoodwords_ on Instagram</a></p></div>
+<nav aria-label="Footer"><a href="review.html">Try it as a customer</a><a href="dashboard.html">Demo dashboard</a><a href="account.html">Shop sign-in</a><a href="partners.html">Partners</a><a href="about.html">About this demo and privacy</a></nav>
+<p class="fine">Google is a trademark of Google LLC. Few Good Words is not connected to or endorsed by Google.</p>
+</div></footer>
+</body>
+</html>

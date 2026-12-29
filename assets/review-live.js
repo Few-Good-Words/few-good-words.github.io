@@ -13,7 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
       box.hidden = true; main.hidden = false;
       startReview({
         live: true, name: s.name, type: s.type, style: s.style, keys: s.topics.filter(function (k) { return Object.prototype.hasOwnProperty.call(TOPICS, k); }), custom: s.custom, langs: s.langs, google: google, lapsed: !s.active,
-        count: function (kind, topics) { call("log_event", { p_code: code, p_visit: visit, p_kind: { scan: "scan", copy: "finished", open: "google", direct: "direct" }[kind], p_topics: (topics || []).map(function (t) { return t.label || t.id; }) }, true).catch(function () { /* a missed count never stops the customer */ }); }
+        count: function (kind, topics, bad) { var ids = function (a) { return (a || []).map(function (t) { return t.label || t.id; }); }; call("log_event", { p_code: code, p_visit: visit, p_kind: { scan: "scan", copy: "finished", open: "google", direct: "direct" }[kind], p_topics: ids(topics), p_bad: ids(bad) }, true).catch(function () { /* a missed count never stops the customer */ }); }
       });
     }).catch(function () { if (tries) setTimeout(function () { load(tries - 1); }, 800); else if (spare) { say("How was your visit?", "Write your review on Google. Good or bad, it helps.", false); var a = document.getElementById("spare"); a.href = spare; a.hidden = false; } else say("The page didn't load", "Check your connection and try again.", true); });
   }
