@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", function () {
   document.getElementById("heroqr").innerHTML = App.qrSvg(new URL("review.html", location.href).href);
+  var busy = Stats.busy(Stats.sample(28).hours); busy.querySelector("h2").remove(); document.getElementById("homebusy").append(busy);
   var phone = document.getElementById("phone"), chips = phone.querySelectorAll(".chips span"), lines = phone.querySelectorAll("[data-type]"), go = phone.querySelector(".go");
   function finish() { chips[0].className = chips[4].className = "on"; lines.forEach(function (l) { l.textContent = l.dataset.type; }); go.textContent = "Copied. Opening Google"; go.classList.add("done"); }
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return finish();

@@ -18,6 +18,7 @@
 <script src="assets/vendor/qrcode.js" defer></script>
 <script src="assets/data.js" defer></script>
 <script src="assets/core.js" defer></script>
+<script src="assets/stats.js" defer></script>
 <script src="assets/home.js" defer></script>
 </head>
 <body class="">
@@ -47,31 +48,33 @@
 
 <section class="band" id="how"><div class="wrap">
 <div class="head"><h2>How a visit becomes a review</h2></div>
-<ol class="steps reveal">
-<li><span>1</span><h3>Scan</h3><p>The code sits on the counter, the bill or the table. It opens a page in the browser, with no app and no sign-in.</p></li>
-<li><span>2</span><h3>Tap</h3><p>The customer taps what was true, such as good service or a long wait. Anyone in a hurry can go straight to Google and just give stars.</p></li>
-<li><span>3</span><h3>Check</h3><p>The words appear as they tap, in English or Hindi. They can change them or add their own.</p></li>
-<li><span>4</span><h3>Post</h3><p>One button copies the text and opens Google's own review form. They choose the stars there, paste and post.</p></li>
+<ol class="steps">
+<li><div class="screen of-scan"><img src="assets/img/step-scan.webp" width="480" height="680" loading="lazy" alt="The printed counter card with its code"></div><h3>Scan</h3><p>The code sits on the counter, the bill or the table. It opens in the browser, with no app and no sign-in.</p></li>
+<li><div class="screen of-tap"><img src="assets/img/step-tap.webp" width="600" height="550" loading="lazy" alt="Choices on the review page, with Good tea or coffee and Long wait selected"></div><h3>Tap</h3><p>Customers tap what was true. Anyone in a hurry can go straight to Google and just give stars.</p></li>
+<li><div class="screen of-check"><img src="assets/img/step-check.webp" width="600" height="550" loading="lazy" alt="The review text, ready to change"></div><h3>Check</h3><p>The words appear as they tap, in English or Hindi. They can change them or add their own.</p></li>
+<li><div class="screen of-post"><img src="assets/img/step-post.webp" width="600" height="550" loading="lazy" alt="The message Copied. Choose your stars, then press and hold to paste."></div><h3>Post</h3><p>One button copies the text and opens Google's own review form, where they choose the stars and post.</p></li>
 </ol></div></section>
+
+<section class="band" id="busy" style="padding-top:0"><div class="wrap times"><div class="stack"><h2>See when customers review</h2><p class="lead">Your account shows the busiest hours and days, what people mention and each visit with its time.</p><a class="btn plain" href="account.html?sample">Open the sample account</a></div><div class="panel"><div id="homebusy"></div><p class="muted">Sample figures from Demo Cafe, a made-up business.</p></div></div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap">
 <div class="head"><h2>Topics that fit the business</h2><p class="lead">Start from a list for your trade, then switch topics on and off.</p></div>
 <div class="types">
-<article class="type reveal"><img src="assets/img/cafe.webp" width="960" height="640" loading="lazy" alt="Milk being poured into a cup of coffee"><h3>Cafes and restaurants</h3><div class="chips"><span>Coffee and tea</span><span>Food</span><span>Seating</span><span>Waiting time</span></div><a href="review.html?t=cafe&amp;n=Demo+Cafe">Try the cafe page</a></article>
-<article class="type reveal"><img src="assets/img/salon.webp" width="678" height="900" loading="lazy" alt="A row of red chairs in a hair salon"><h3>Salons and barbers</h3><div class="chips"><span>Haircut</span><span>Colour</span><span>Advice</span><span>Cleanliness</span></div><a href="review.html?t=salon&amp;n=Demo+Salon">Try the salon page</a></article>
-<article class="type reveal"><img src="assets/img/shop.webp" width="960" height="640" loading="lazy" alt="Customers at the counter of a busy food shop"><h3>Shops</h3><div class="chips"><span>Range</span><span>Quality</span><span>Service</span><span>Parking</span></div><a href="review.html?t=shop&amp;n=Demo+Shop">Try the shop page</a></article>
+<article class="type"><img src="assets/img/cafe.webp" width="960" height="640" loading="lazy" alt="Milk being poured into a cup of coffee"><h3>Cafes and restaurants</h3><div class="chips"><span>Coffee and tea</span><span>Food</span><span>Seating</span><span>Waiting time</span></div><a href="review.html?t=cafe&amp;n=Demo+Cafe">Try the cafe page</a></article>
+<article class="type"><img src="assets/img/salon.webp" width="678" height="900" loading="lazy" alt="A row of red chairs in a hair salon"><h3>Salons and barbers</h3><div class="chips"><span>Haircut</span><span>Colour</span><span>Advice</span><span>Cleanliness</span></div><a href="review.html?t=salon&amp;n=Demo+Salon">Try the salon page</a></article>
+<article class="type"><img src="assets/img/shop.webp" width="960" height="640" loading="lazy" alt="Customers at the counter of a busy food shop"><h3>Shops</h3><div class="chips"><span>Range</span><span>Quality</span><span>Service</span><span>Parking</span></div><a href="review.html?t=shop&amp;n=Demo+Shop">Try the shop page</a></article>
 </div></div></section>
 
 <section class="band" id="styles" style="padding-top:0"><div class="wrap">
 <div class="head"><h2>Two review styles</h2><p class="lead">You choose how much help customers get. More help is quicker for them and carries more risk for your Google profile.</p></div>
 <div class="pair">
-<article class="reveal"><h3>Own words</h3><p>The customer taps topics and finishes the sentence openings.</p>
+<article><h3>Own words</h3><p>The customer taps topics and finishes the sentence openings.</p>
 <div class="sample"><span>The service was <span class="blank">&nbsp;</span></span><span>The wait was <span class="blank">&nbsp;</span></span></div>
 <p>Every review reads differently because the customer wrote it. Included in every plan and switched on by default.</p>
 <div class="note calm"><strong>Lower risk.</strong> The topics are neutral and nobody is asked to say anything in particular. Google has not approved this or any other review tool.</div>
 <a href="review.html?s=own">Try own words</a></article>
-<article class="reveal"><h3>Drafted review</h3><p>The customer taps short choices such as "Good service" or "Long wait". The review appears as they tap, and they can change it.</p>
-<div class="sample"><span>Good coffee, served hot. It took longer than I was told.</span></div>
+<article><h3>Drafted review</h3><p>The customer taps short choices such as "Good service" or "Long wait". The review appears as they tap, and they can change it.</p>
+<div class="sample"><div class="chips picked"><span>Good tea or coffee</span><span>Long wait</span></div><span>I enjoyed my drink. The wait was too long.</span></div>
 <p>Fastest for the customer. Included from the Growth plan, and off until you switch it on.</p>
 <div class="note"><strong>Higher risk.</strong> Google says businesses should not ask for specific content in reviews, and does not allow the same content to be posted repeatedly. If it decides reviews break its rules it can remove them, stop new ones for a time, or show a warning on your profile. <a style="color:inherit" href="https://support.google.com/contributionpolicy/answer/7400114" rel="noopener">Read Google's policy</a></div>
 <a href="review.html?s=draft">Try a drafted review</a></article>
@@ -82,36 +85,36 @@
 <div class="scroll" tabindex="0" role="region" aria-label="Plan comparison"><table class="plans">
 <thead><tr><td></td><th scope="col">Starter<small>₹499 a month</small></th><th scope="col">Growth<small>₹899 a month</small></th><th scope="col">Pro<small>₹1,799 a month</small></th></tr></thead>
 <tbody>
-<tr><th scope="row">Topics customers can tap</th><td>4</td><td>8</td><td>16, including 8 you write</td></tr>
-<tr><th scope="row">Review styles</th><td>Own words</td><td>Own words and drafted</td><td>Own words and drafted</td></tr>
-<tr><th scope="row">Languages</th><td>English</td><td>English and Hindi</td><td>English and Hindi</td></tr>
-<tr><th scope="row">Locations</th><td>1</td><td>1</td><td>3</td></tr>
-<tr><th scope="row">Scan counts and printable code</th><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+<tr><th scope="row">Topics customers can tap</th><td data-plan="Starter">4</td><td data-plan="Growth">8</td><td data-plan="Pro">16, including 8 you write</td></tr>
+<tr><th scope="row">Review styles</th><td data-plan="Starter">Own words</td><td data-plan="Growth">Own words and drafted</td><td data-plan="Pro">Own words and drafted</td></tr>
+<tr><th scope="row">Languages</th><td data-plan="Starter">English</td><td data-plan="Growth">English and Hindi</td><td data-plan="Pro">English and Hindi</td></tr>
+<tr><th scope="row">Locations</th><td data-plan="Starter">1</td><td data-plan="Growth">1</td><td data-plan="Pro">3</td></tr>
+<tr><th scope="row">Scan counts and printable code</th><td data-plan="Starter">Yes</td><td data-plan="Growth">Yes</td><td data-plan="Pro">Yes</td></tr>
 </tbody></table></div>
 <p style="margin-top:28px"><a class="btn" href="dashboard.html#plan">Compare plans in the dashboard</a></p>
 </div></section>
 
 <section class="band" style="padding-top:0"><div class="wrap split">
-<div class="stack reveal"><h2>Know a business that needs this?</h2><p class="lead">Refer one and earn 20% of its subscription for as long as it pays. If someone you introduced refers a business, you earn 5% of that one too.</p><p>Joining is free and there are two levels. Commission comes only from subscriptions that businesses have paid.</p><a class="btn" href="partners.html">See how partners earn</a></div>
+<div class="stack"><h2>Know a business that needs this?</h2><p class="lead">Refer one and earn 20% of its subscription for as long as it pays. If someone you introduced refers a business, you earn 5% of that one too.</p><p>Joining is free and there are two levels. Commission comes only from subscriptions that businesses have paid.</p><a class="btn" href="partners.html">See how partners earn</a></div>
 <svg class="levels reveal" viewBox="0 0 640 400" role="img" aria-label="You earn 20 percent from a business you refer and 5 percent from a business referred by a partner you introduced"><path d="M150 82H330"/><path d="M110 122V278"/><path d="M190 318H330"/><path d="M150 122C190 220 360 150 440 278" stroke-dasharray="7 8"/><rect x="30" y="42" width="160" height="80" rx="18" fill="var(--brand)"/><text class="t w" x="110" y="89" text-anchor="middle">You</text><rect x="30" y="278" width="160" height="80" rx="18" fill="var(--tint)"/><text class="t" x="110" y="314" text-anchor="middle">Partner</text><text x="110" y="338" text-anchor="middle">you introduced</text><rect x="330" y="42" width="280" height="80" rx="18" fill="var(--surface)" stroke="var(--line)"/><text class="t" x="352" y="78">Business you referred</text><text x="352" y="103">You earn 20% of what it pays</text><rect x="330" y="278" width="280" height="96" rx="18" fill="var(--surface)" stroke="var(--line)"/><text class="t" x="352" y="312">Business they referred</text><text x="352" y="336">They earn 20%</text><text x="352" y="359">You earn 5%</text></svg>
 
 </div></section>
 
-<section class="band" id="join" style="padding-top:0"><div class="wrap"><div class="join"><div class="stack"><h2>We're looking for 10 shops</h2><p class="lead">The first test is free and runs for four weeks. You get a printed code for the counter and your own account with the counts.</p></div><div class="stack"><a class="btn" href="mailto:fewgoodwordss@gmail.com?subject=Shop%20test">Email us about your shop</a><a href="https://www.instagram.com/fewgoodwords_/" rel="noopener">Message @fewgoodwords_ on Instagram</a></div></div></div></section>
-
-<section class="band" style="padding-top:0"><div class="wrap">
-<div class="head"><h2>Questions</h2></div>
+<section class="band" style="padding-top:0"><div class="wrap faq">
+<h2>Questions</h2><div>
 <details><summary>Can unhappy customers leave a review too?</summary><p>Yes. Everyone sees the same page and the same link to Google. Google does not allow businesses to ask only happy customers, so there is no setting for it.</p></details>
 <details><summary>Can I offer a discount for a review?</summary><p>No. Google bans payment, discounts and free goods in exchange for reviews. Please don't add an offer next to the code.</p></details>
 <details><summary>Does the count show how many reviews were posted?</summary><p>It shows scans, finished texts and visits to Google. Google doesn't report back whether somebody pressed Post, so compare the count with the reviews on your profile.</p></details>
 <details><summary>What happens to printed codes if I stop paying?</summary><p>They keep working as a plain link to your Google review form. The topics, languages and counts stop until you renew.</p></details>
 <details><summary>Can I see when customers leave reviews?</summary><p>You see the busiest hours and days for visits to Google, and a list of recent visits with their times. <a href="account.html?sample">Open the sample account</a> to see it.</p></details>
 <details><summary>Can the business read what a customer writes?</summary><p>Only once it is on Google. The business sees counts and which topics were tapped.</p></details>
-</div></section>
+</div></div></section>
+<section class="band" id="join" style="padding-top:0"><div class="wrap"><div class="join"><div class="stack"><h2>We're looking for 10 shops</h2><p class="lead">The first test is free and runs for four weeks. You get a printed code for the counter and your own account with the counts.</p><div class="rowbtns"><a class="btn" href="mailto:fewgoodwordss@gmail.com?subject=Shop%20test">Email us about your shop</a><a class="icon big" href="https://www.instagram.com/fewgoodwords_/" rel="noopener" aria-label="Few Good Words on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.500"/><circle cx="12" cy="12" r="4.200"/></g><circle cx="17.200" cy="6.800" r="1.300" fill="currentColor"/></svg></a></div></div>
+<a class="posts" href="https://www.instagram.com/fewgoodwords_/" rel="noopener" aria-label="Open our Instagram"><img src="assets/img/post-1.webp" width="480" height="600" loading="lazy" alt=""><img src="assets/img/post-2.webp" width="480" height="600" loading="lazy" alt=""><img src="assets/img/post-3.webp" width="480" height="600" loading="lazy" alt=""></a></div></div></section>
 </main>
 <a class="round totop" href="#main" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 <footer class="foot"><div class="wrap">
-<div><a class="logo" href="index.html">Few Good Words</a><p>We are getting ready to test with 10 shops in India. The businesses in the demo are samples.</p><p style="margin-top:12px"><a href="mailto:fewgoodwordss@gmail.com">fewgoodwordss@gmail.com</a><br><a href="https://www.instagram.com/fewgoodwords_/" rel="noopener">@fewgoodwords_ on Instagram</a></p></div>
+<div><a class="logo" href="index.html"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M10 1h12a7 7 0 0 1 7 7v12a7 7 0 0 1-7 7h-7.500l-5.300 4.200A1 1 0 0 1 7.600 30.400V26.600A7 7 0 0 1 3 20V8a7 7 0 0 1 7-7zM10.500 5.200a3.300 3.300 0 0 0-3.300 3.300v11a3.300 3.300 0 0 0 3.300 3.300h11a3.300 3.300 0 0 0 3.300-3.300v-11a3.300 3.300 0 0 0-3.300-3.300z"/><rect x="11" y="9" width="10" height="10" rx="2.500" fill="currentColor"/></svg>Few Good Words</a><p>We are getting ready to test with 10 shops in India. The businesses in the demo are samples.</p><div class="icons"><a class="icon" href="https://www.instagram.com/fewgoodwords_/" rel="noopener" aria-label="Few Good Words on Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.500"/><circle cx="12" cy="12" r="4.200"/></g><circle cx="17.200" cy="6.800" r="1.300" fill="currentColor"/></svg></a><a class="icon" href="mailto:fewgoodwordss@gmail.com" aria-label="Email us" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.500l8 6 8-6"/></g></svg></a></div></div>
 <nav aria-label="Footer"><a href="review.html">Try it as a customer</a><a href="dashboard.html">Demo dashboard</a><a href="account.html">Shop sign-in</a><a href="partners.html">Partners</a><a href="about.html">About this demo and privacy</a></nav>
 <p class="fine">Google is a trademark of Google LLC. Few Good Words is not connected to or endorsed by Google.</p>
 </div></footer>
